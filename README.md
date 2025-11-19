@@ -86,8 +86,7 @@ These metrics help evaluate how well each model handles the class imbalance (73%
 - Python  
 - Pandas  
 - NumPy  
-- Matplotlib  
-- Seaborn  
+- Matplotlib    
 - scikit-learn  
 
 ---
